@@ -21,7 +21,35 @@
 * Clothing
 * Piggy Bank/Wallet
 * Leaderboard
+* Player win/loss record
+* Player health
 * Admin config board
+* Table
+
+## Wallet
+
+* total amount for each player = $100
+
+## Food Characteristics
+
+* Banana cost = $5
+* Banana accuracy = 80%
+* Banana damage = 5%
+* Jello cost = $10
+* Jello accuracy = 60%
+* Jello damage = 10%
+* Pizza cost = $20
+* Pizza accuracy= 70%
+* Pizza damage = 20%
+
+## Defense Characteristics (percentage deducted from damage)
+
+* Tee-shirt = 10%
+* Tee-shirt cost =$10
+* Tray = 30%
+* Tray cost = $20
+* Trash bag = 70%
+* Trash bag cost = $50
 
 ## Events and Stories
 
