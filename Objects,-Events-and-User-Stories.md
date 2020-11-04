@@ -8,10 +8,12 @@
 
 ## Rules
 
-* Max of 3 or 4  of fights a day (reduces the penalty for not a playing a day or two)
+* Max of 3 or 4 of fights a day (reduces the penalty for not a playing a day or two)
 * Each player takes turns in fights
-* If you zero out any characteristic (strength, defense, dexterity) after an opponent's throw you you lose
+* If you zero out any characteristic (strength, defense, dexterity) after an opponent's throw you lose
 * If you quit a fight before your third turn you automatically lose
+* If you exit the game (exit Teams) in progress all your stats (health, gear health, inventory) go to zero
+* Re-entering a game in progress gives you the stats you left with, which is zero if you quit an in-progress game
 
 ## Entities and Properties
 
